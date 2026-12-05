@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mariama Sagna | IT Project Manager & Software Development </title>
+    <title>Mariama Sagna | IT Project Manager & Software Development</title>
     <style>
         :root {
             --primary: #1e293b;
@@ -174,6 +174,38 @@
             font-weight: bold;
         }
 
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-top: 1.25rem;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 1rem;
+            margin-right: 0.75rem;
+            padding: 0.5rem 1rem;
+            background-color: var(--secondary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .btn-link:hover {
+            background-color: var(--accent);
+        }
+
         footer {
             background-color: var(--primary);
             color: #94a3b8;
@@ -192,6 +224,7 @@
             <nav>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
+                <a href="#code-review">Code Review</a>
                 <a href="#projects">Projects</a>
             </nav>
         </div>
@@ -250,13 +283,36 @@
         </div>
     </section>
 
+    <section id="code-review" class="section">
+        <h2 class="section-title">CS-499 Code Review</h2>
+        <div class="card">
+            <h3>Grazioso Salvare Animal Shelter Dashboard – Baseline Code Review</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-light);"><em>Milestone One | Software Design, Algorithms & Databases</em></p>
+            <p>In this code review, I walk through the original CS-340 Grazioso Salvare Animal Shelter Dashboard, evaluate its existing functionality and limitations, and outline my planned enhancements across Software Design and Engineering, Algorithms and Data Structures, and Databases.</p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/vdMIn6xHlzw"
+                    title="CS-499 Code Review Video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div>
+                <a class="btn-link" href="https://www.youtube.com/watch?v=vdMIn6xHlzw" target="_blank" rel="noopener">Watch on YouTube</a>
+                <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">View Original CS-340 Code</a>
+            </div>
+        </div>
+    </section>
+
     <section id="projects" class="section">
         <h2 class="section-title">Current Initiatives & Enhancements</h2>
         <div class="card">
             <h3>Full-Stack Client Management Application</h3>
             <p style="margin-bottom: 1rem; color: var(--text-light);"><em>Primary Developer & Project Manager</em></p>
             <p>Currently engineering a comprehensive personal business application tailored for personal training environments. This highly secure application provides client profile management, personalized fitness routine scheduling, and direct payment processing tracking mechanisms.</p>
-            <p style="margin-top: 0.5rem;">To demonstrate authentic database capability and architecture insight, the application relies on custom backend engineering using **MongoDB** rather than pre-packaged cloud abstraction toolsets.</p>
+            <p style="margin-top: 0.5rem;">To demonstrate authentic database capability and architecture insight, the application relies on custom backend engineering using <strong>MongoDB</strong> rather than pre-packaged cloud abstraction toolsets.</p>
         </div>
     </section>
 
