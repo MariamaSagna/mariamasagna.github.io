@@ -176,4 +176,202 @@
 
         .skills-list li::before {
             content: "✓";
-            color: var
+            color: var(--secondary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-top: 1.25rem;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 1rem;
+            margin-right: 0.75rem;
+            padding: 0.5rem 1rem;
+            background-color: var(--secondary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .btn-link:hover {
+            background-color: var(--accent);
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.87rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Mariama Sagna, PMP</div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#code-review">Code Review</a>
+                <a href="#enhancements">Enhancements</a>
+                <a href="#projects">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Mariama Sagna</h1>
+            <p>IT Project Manager & Software Developer</p>
+            <div>
+                <span class="badge">PMP® Certified</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title">Professional Summary</h2>
+                <p>I am a final-semester Computer Science student at Southern New Hampshire University (SNHU) with a strong technical foundation built over two years of rigorous coursework and hands-on full-stack development experience.</p>
+                <p>With a background in technical certifications, including CompTIA A+, Network+, and CySA+, I discovered a passion for IT project management. I excel at managing software development lifecycles from initiation to closure, bridging the gap between technical developer teams and high-level business stakeholders.</p>
+                <p>Having a hands-on technical baseline means that when I lead a project, I understand how the underlying software architecture works, enabling efficient issue resolution, highly secure system planning, and precise requirement translation.</p>
+            </div>
+            
+            <div class="about-sidebar">
+                <div class="card">
+                    <h3>Education</h3>
+                    <p><strong>B.S. Computer Science</strong><br>Southern New Hampshire University<br>Graduating In December</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="background-color: #f1f5f9;">
+        <div class="section">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="about-grid">
+                <div class="card">
+                    <h3>Technical Domain Knowledge</h3>
+                    <ul class="skills-list">
+                        <li><strong>Cybersecurity:</strong> Securing network landscapes, posture assessment, and compliance architecture frameworks.</li>
+                        <li><strong>Full-Stack Development:</strong> Deep-diving into modern web stacks, including MEAN stack application engineering.</li>
+                        <li><strong>Database Management:</strong> Practical backend implementation utilizing structured relational databases and MongoDB from scratch.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Project Governance</h3>
+                    <ul class="skills-list">
+                        <li>Agile & Scrum Methodologies</li>
+                        <li>Cross-functional Team Leadership</li>
+                        <li>Technical Scope Translation</li>
+                        <li>SDLC Lifecycle Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="code-review" class="section">
+        <h2 class="section-title">CS-499 Code Review</h2>
+        <div class="card">
+            <h3>Grazioso Salvare Animal Shelter Dashboard – Baseline Code Review</h3>
+            <p style="color: var(--text-light);"><em>Milestone One | Software Design, Algorithms & Databases</em></p>
+            <p>In this code review, I walk through the original CS-340 Grazioso Salvare Animal Shelter Dashboard, evaluate its existing functionality and limitations, and outline my planned enhancements across Software Design and Engineering, Algorithms and Data Structures, and Databases.</p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/vdMIn6xHlzw"
+                    title="CS-499 Code Review Video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div>
+                <a class="btn-link" href="https://www.youtube.com/watch?v=vdMIn6xHlzw" target="_blank" rel="noopener">Watch on YouTube</a>
+                <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">View Original CS-340 Code</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="enhancements" style="background-color: #f1f5f9;">
+        <div class="section">
+            <h2 class="section-title">Capstone Enhancements</h2>
+            <div class="card">
+                <h3>Enhancement One: Software Design and Engineering</h3>
+                <p style="color: var(--text-light);"><em>Grazioso Salvare Animal Shelter Dashboard – Decoupled MERN Stack Architecture</em></p>
+                <p>The original CS-340 artifact was a monolithic Python/Dash dashboard running inside a Jupyter Notebook, where the user interface, business logic, and MongoDB queries were tightly coupled. While functional for a classroom prototype, that structure limited scalability, maintainability, and real-world web deployment.</p>
+                <p>For this enhancement, I re-engineered the dashboard into a decoupled MERN-stack web application. The Node.js and Express REST API (<code>backend_server.js</code>) handles MongoDB connections, environment-variable configuration via <code>dotenv</code>, CORS middleware, and rescue-profile filtering, while the React frontend (<code>frontend_src_App.jsx</code>) manages UI state with hooks (<code>useState</code> and <code>useEffect</code>) and dynamically renders filtered Austin Animal Center records.</p>
+                <p>Incorporating instructor feedback, I also added thorough inline documentation across both files to clearly explain middleware setup, query logic, error handling, and component rendering. This enhancement demonstrates my ability to apply modern full-stack software engineering practices (Course Outcome 4) and communicate technical design clearly through clean, well-documented code (Course Outcome 2).</p>
+
+                <div>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Enhancement-1-Software-Design" target="_blank" rel="noopener">View Enhancement One Code</a>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">Compare with Original Code</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Enhancement Two: Algorithms and Data Structures</h3>
+                <p style="color: var(--text-light);"><em>Grazioso Salvare Dashboard – Dictionary-Based Filtering &amp; Server-Side Aggregation Pipelines</em></p>
+                <p>In the baseline CS-340 dashboard, filtering relied on repetitive conditional branching, and large datasets were pulled into Python and Pandas before being trimmed, sorted, and counted in memory. As the shelter dataset grows, transferring unnecessary fields and performing client-side aggregations creates avoidable memory and latency overhead.</p>
+                <p>To optimize both time and space complexity, I refactored the rescue profile logic in <code>ProjectTwoDashboard.ipynb</code> to use a hash-table dictionary (<code>rescue_filters</code>) for constant-time <em>O(1)</em> query lookup. In <code>animal_shelter.py</code>, I implemented MongoDB aggregation pipelines (<code>read_pipeline</code> and <code>get_breed_counts</code>) using <code>$match</code>, <code>$project</code>, <code>$group</code>, and <code>$sort</code> stages so filtering, column pruning, sorting by age, and breed-count grouping execute directly on the database server.</p>
+                <p>I also replaced hardcoded database credentials with environment variables and added an authentication gate to protect shelter records. This enhancement demonstrates my ability to design and evaluate algorithmic solutions and data structures that manage trade-offs in performance and scalability (Course Outcome 3) while applying security-minded practices (Course Outcome 5).</p>
+
+                <div>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Enhancement-2-Algorithms-Data-Structures" target="_blank" rel="noopener">View Enhancement Two Code</a>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">Compare with Original Code</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Enhancement Three: Databases</h3>
+                <p style="color: var(--text-light);"><em>Grazioso Salvare MongoDB Layer – ESR Compound Indexing, $jsonSchema Validation &amp; NoSQL Security</em></p>
+                <p>The original CS-340 MongoDB implementation relied on unindexed full collection scans (<code>COLLSCAN</code>), lacked server-side data validation, and did not sanitize incoming queries or guard against destructive CRUD calls. In a production environment, those gaps create both performance bottlenecks and security vulnerabilities.</p>
+                <p>For this enhancement, I upgraded <code>animal_shelter.py</code> with a compound index (<code>rescue_profile_idx</code>) ordered by the Equality–Sort–Range (ESR) rule alongside a single-field <code>animal_id</code> index, shifting rescue queries from full scans to indexed scans (<code>IXSCAN</code>) verified via MongoDB's <code>explain()</code> benchmarking. I also enforced server-side data integrity with a <code>$jsonSchema</code> validator via <code>collMod</code>, added recursive query sanitization to block dangerous NoSQL injection operators (<code>$where</code>, <code>$function</code>, <code>$accumulator</code>), and implemented CRUD guardrails that reject empty deletes and unsafe updates missing atomic operators like <code>$set</code>.</p>
+                <p>All enhancements are verified by an automated test suite (<code>test_db_enhancements.py</code>) that benchmarks before-and-after index performance, validates schema rejection of malformed records, and confirms security guardrails. This work demonstrates my ability to design secure, high-performance database architectures (Course Outcomes 4 and 5).</p>
+
+                <div>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Enhancement-3-Databases" target="_blank" rel="noopener">View Enhancement Three Code</a>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">Compare with Original Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Current Initiatives & Enhancements</h2>
+        <div class="card">
+            <h3>Full-Stack Client Management Application</h3>
+            <p style="color: var(--text-light);"><em>Primary Developer & Project Manager</em></p>
+            <p>Currently engineering a comprehensive personal business application tailored for personal training environments. This highly secure application provides client profile management, personalized fitness routine scheduling, and direct payment processing tracking mechanisms.</p>
+            <p>To demonstrate authentic database capability and architecture insight, the application relies on custom backend engineering using <strong>MongoDB</strong> rather than pre-packaged cloud abstraction toolsets.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mariama Sagna. All rights reserved. | ePortfolio Hosted via GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
