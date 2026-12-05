@@ -156,6 +156,14 @@
             margin-bottom: 0.75rem;
         }
 
+        .card p {
+            margin-bottom: 0.85rem;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
         .skills-list {
             list-style: none;
         }
@@ -175,150 +183,4 @@
         }
 
         .video-container {
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            margin-top: 1.25rem;
-            border-radius: 6px;
-            overflow: hidden;
-        }
-
-        .video-container iframe {
-            display: block;
-            width: 100%;
-            height: 100%;
-            border: 0;
-        }
-
-        .btn-link {
-            display: inline-block;
-            margin-top: 1rem;
-            margin-right: 0.75rem;
-            padding: 0.5rem 1rem;
-            background-color: var(--secondary);
-            color: var(--white);
-            text-decoration: none;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-
-        .btn-link:hover {
-            background-color: var(--accent);
-        }
-
-        footer {
-            background-color: var(--primary);
-            color: #94a3b8;
-            text-align: center;
-            padding: 2rem;
-            font-size: 0.87rem;
-            margin-top: 4rem;
-        }
-    </style>
-</head>
-<body>
-
-    <header>
-        <div class="nav-container">
-            <div class="logo">Mariama Sagna, PMP</div>
-            <nav>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#code-review">Code Review</a>
-                <a href="#projects">Projects</a>
-            </nav>
-        </div>
-    </header>
-
-    <section class="hero">
-        <div class="hero-container">
-            <h1>Mariama Sagna</h1>
-            <p>IT Project Manager & Software Developer</p>
-            <div>
-                <span class="badge">PMP® Certified</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="section">
-        <div class="about-grid">
-            <div class="about-text">
-                <h2 class="section-title">Professional Summary</h2>
-                <p>I am a final-semester Computer Science student at Southern New Hampshire University (SNHU) with a strong technical foundation built over two years of rigorous coursework and hands-on full-stack development experience.</p>
-                <p>With a background in technical certifications, including CompTIA A+, Network+, and CySA+, I discovered a passion for IT project management. I excel at managing software development lifecycles from initiation to closure, bridging the gap between technical developer teams and high-level business stakeholders.</p>
-                <p>Having a hands-on technical baseline means that when I lead a project, I understand how the underlying software architecture works, enabling efficient issue resolution, highly secure system planning, and precise requirement translation.</p>
-            </div>
-            
-            <div class="about-sidebar">
-                <div class="card">
-                    <h3>Education</h3>
-                    <p><strong>B.S. Computer Science</strong><br>Southern New Hampshire University<br>Graduating In December</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" style="background-color: #f1f5f9;">
-        <div class="section">
-            <h2 class="section-title">Core Competencies</h2>
-            <div class="about-grid">
-                <div class="card">
-                    <h3>Technical Domain Knowledge</h3>
-                    <ul class="skills-list">
-                        <li><strong>Cybersecurity:</strong> Securing network landscapes, posture assessment, and compliance architecture frameworks.</li>
-                        <li><strong>Full-Stack Development:</strong> Deep-diving into modern web stacks, including MEAN stack application engineering.</li>
-                        <li><strong>Database Management:</strong> Practical backend implementation utilizing structured relational databases and MongoDB from scratch.</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>Project Governance</h3>
-                    <ul class="skills-list">
-                        <li>Agile & Scrum Methodologies</li>
-                        <li>Cross-functional Team Leadership</li>
-                        <li>Technical Scope Translation</li>
-                        <li>SDLC Lifecycle Management</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="code-review" class="section">
-        <h2 class="section-title">CS-499 Code Review</h2>
-        <div class="card">
-            <h3>Grazioso Salvare Animal Shelter Dashboard – Baseline Code Review</h3>
-            <p style="margin-bottom: 1rem; color: var(--text-light);"><em>Milestone One | Software Design, Algorithms & Databases</em></p>
-            <p>In this code review, I walk through the original CS-340 Grazioso Salvare Animal Shelter Dashboard, evaluate its existing functionality and limitations, and outline my planned enhancements across Software Design and Engineering, Algorithms and Data Structures, and Databases.</p>
-
-            <div class="video-container">
-                <iframe
-                    src="https://www.youtube.com/embed/vdMIn6xHlzw"
-                    title="CS-499 Code Review Video"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen>
-                </iframe>
-            </div>
-
-            <div>
-                <a class="btn-link" href="https://www.youtube.com/watch?v=vdMIn6xHlzw" target="_blank" rel="noopener">Watch on YouTube</a>
-                <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">View Original CS-340 Code</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="section">
-        <h2 class="section-title">Current Initiatives & Enhancements</h2>
-        <div class="card">
-            <h3>Full-Stack Client Management Application</h3>
-            <p style="margin-bottom: 1rem; color: var(--text-light);"><em>Primary Developer & Project Manager</em></p>
-            <p>Currently engineering a comprehensive personal business application tailored for personal training environments. This highly secure application provides client profile management, personalized fitness routine scheduling, and direct payment processing tracking mechanisms.</p>
-            <p style="margin-top: 0.5rem;">To demonstrate authentic database capability and architecture insight, the application relies on custom backend engineering using <strong>MongoDB</strong> rather than pre-packaged cloud abstraction toolsets.</p>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Mariama Sagna. All rights reserved. | ePortfolio Hosted via GitHub Pages</p>
-    </footer>
-
-</body>
-</html>
+            width: 100
