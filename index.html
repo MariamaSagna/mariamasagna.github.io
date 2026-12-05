@@ -330,6 +330,19 @@
                     <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">Compare with Original Code</a>
                 </div>
             </div>
+
+            <div class="card">
+                <h3>Enhancement Two: Algorithms and Data Structures</h3>
+                <p style="color: var(--text-light);"><em>Grazioso Salvare Dashboard – Dictionary-Based Filtering &amp; Server-Side Aggregation Pipelines</em></p>
+                <p>In the baseline CS-340 dashboard, filtering relied on repetitive conditional branching, and large datasets were pulled into Python and Pandas before being trimmed, sorted, and counted in memory. As the shelter dataset grows, transferring unnecessary fields and performing client-side aggregations creates avoidable memory and latency overhead.</p>
+                <p>To optimize both time and space complexity, I refactored the rescue profile logic in <code>ProjectTwoDashboard.ipynb</code> to use a hash-table dictionary (<code>rescue_filters</code>) for constant-time <em>O(1)</em> query lookup. In <code>animal_shelter.py</code>, I implemented MongoDB aggregation pipelines (<code>read_pipeline</code> and <code>get_breed_counts</code>) using <code>$match</code>, <code>$project</code>, <code>$group</code>, and <code>$sort</code> stages so filtering, column pruning, sorting by age, and breed-count grouping execute directly on the database server.</p>
+                <p>I also replaced hardcoded database credentials with environment variables and added an authentication gate to protect shelter records. This enhancement demonstrates my ability to design and evaluate algorithmic solutions and data structures that manage trade-offs in performance and scalability (Course Outcome 3) while applying security-minded practices (Course Outcome 5).</p>
+
+                <div>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Enhancement-2-Algorithms-Data-Structures" target="_blank" rel="noopener">View Enhancement Two Code</a>
+                    <a class="btn-link" href="https://github.com/MariamaSagna/mariamasagna.github.io/tree/main/Original-Artifact" target="_blank" rel="noopener">Compare with Original Code</a>
+                </div>
+            </div>
         </div>
     </section>
 
